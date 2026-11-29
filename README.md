@@ -114,11 +114,11 @@ At the convergence of performance, scalability, and design intelligence.
 
 
 <!--START_SECTION:activity-->
-1. 🚀 Published release [v1.0.0 — Initial Release](https://github.com/d3mio/auto-depshield-gui-inspector-820/releases/tag/v1.0.0) in [d3mio/auto-depshield-gui-inspector-820](https://github.com/d3mio/auto-depshield-gui-inspector-820)
-2. 🚀 Published release [v1.0.0 — Initial Release](https://github.com/d3mio/auto-depshield-gui-inspector-794/releases/tag/v1.0.0) in [d3mio/auto-depshield-gui-inspector-794](https://github.com/d3mio/auto-depshield-gui-inspector-794)
-3. 🚀 Published release [v1.0.0 — Initial Release](https://github.com/d3mio/auto-priceradar-intelligence-engine-969/releases/tag/v1.0.0) in [d3mio/auto-priceradar-intelligence-engine-969](https://github.com/d3mio/auto-priceradar-intelligence-engine-969)
-4. 🚀 Published release [v1.0.0 — Initial Release](https://github.com/d3mio/auto-priceradar-intelligence-engine-949/releases/tag/v1.0.0) in [d3mio/auto-priceradar-intelligence-engine-949](https://github.com/d3mio/auto-priceradar-intelligence-engine-949)
-5. 🚀 Published release [v1.0.0 — Initial Release](https://github.com/d3mio/auto-priceradar-intelligence-engine-117/releases/tag/v1.0.0) in [d3mio/auto-priceradar-intelligence-engine-117](https://github.com/d3mio/auto-priceradar-intelligence-engine-117)
-6. 🚀 Published release [v1.0.0 — Initial Release](https://github.com/d3mio/auto-depshield-gui-inspector-465/releases/tag/v1.0.0) in [d3mio/auto-depshield-gui-inspector-465](https://github.com/d3mio/auto-depshield-gui-inspector-465)
-7. 🚀 Published release [v1.0.0 — Initial Release](https://github.com/d3mio/auto-depshield-gui-inspector-193/releases/tag/v1.0.0) in [d3mio/auto-depshield-gui-inspector-193](https://github.com/d3mio/auto-depshield-gui-inspector-193)
+1. 🚀 Published release [v1.0.0 — Initial Release](https://github.com/d3mio/auto-depshield-gui-inspector-357/releases/tag/v1.0.0) in [d3mio/auto-depshield-gui-inspector-357](https://github.com/d3mio/auto-depshield-gui-inspector-357)
+2. 🚀 Published release [v1.0.0 — Initial Release](https://github.com/d3mio/auto-depshield-gui-inspector-820/releases/tag/v1.0.0) in [d3mio/auto-depshield-gui-inspector-820](https://github.com/d3mio/auto-depshield-gui-inspector-820)
+3. 🚀 Published release [v1.0.0 — Initial Release](https://github.com/d3mio/auto-depshield-gui-inspector-794/releases/tag/v1.0.0) in [d3mio/auto-depshield-gui-inspector-794](https://github.com/d3mio/auto-depshield-gui-inspector-794)
+4. 🚀 Published release [v1.0.0 — Initial Release](https://github.com/d3mio/auto-priceradar-intelligence-engine-969/releases/tag/v1.0.0) in [d3mio/auto-priceradar-intelligence-engine-969](https://github.com/d3mio/auto-priceradar-intelligence-engine-969)
+5. 🚀 Published release [v1.0.0 — Initial Release](https://github.com/d3mio/auto-priceradar-intelligence-engine-949/releases/tag/v1.0.0) in [d3mio/auto-priceradar-intelligence-engine-949](https://github.com/d3mio/auto-priceradar-intelligence-engine-949)
+6. 🚀 Published release [v1.0.0 — Initial Release](https://github.com/d3mio/auto-priceradar-intelligence-engine-117/releases/tag/v1.0.0) in [d3mio/auto-priceradar-intelligence-engine-117](https://github.com/d3mio/auto-priceradar-intelligence-engine-117)
+7. 🚀 Published release [v1.0.0 — Initial Release](https://github.com/d3mio/auto-depshield-gui-inspector-465/releases/tag/v1.0.0) in [d3mio/auto-depshield-gui-inspector-465](https://github.com/d3mio/auto-depshield-gui-inspector-465)
 <!--END_SECTION:activity-->
